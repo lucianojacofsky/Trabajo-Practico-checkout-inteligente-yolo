@@ -96,9 +96,3 @@ python tracking_videos.py ../resultados/modelo_final_best.pt ../videos/video_11.
 Genera un video con el tracking para ByteTrack y otro para BoT-SORT, e imprime los IDs por clase y el ticket por cruce de línea.
 
 **Entrenamiento:** el notebook descarga las imágenes desde el export NDJSON de Ultralytics Platform, pero esas URLs firmadas ya vencieron. Para reentrenar, usar el split que está en `dataset/yolo`: definir `DATA_YAML` apuntando a ese `data.yaml` (agregándole `path:` con la ruta absoluta a `dataset/yolo`) y correr desde la sección 2. En CPU cada entrenamiento tarda entre 17 y 25 minutos; con GPU, bastante menos.
-
-## Integrantes
-
-- Luciano Jacofsky
-- Ian Van Leeuwen
-- Facundo Guledjian
