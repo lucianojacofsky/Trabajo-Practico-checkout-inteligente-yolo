@@ -1,0 +1,13 @@
+runs/**/weights/
+*_custom.yaml
+tracking_*.mp4
+tp4/
+tp4_resultados*.zip
+*.ndjson
+dataset/imagenes/
+Enunciado*.pdf
+Cumplimiento*.pdf
+informe_fuente/
+.ipynb_checkpoints/
+__pycache__/
+.env
